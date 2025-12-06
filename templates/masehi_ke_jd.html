@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Masehi → Julian Date (JD)</h2>
+<form method="POST" class="mt-3">
+  <div class="mb-3">
+    <label class="form-label">Pilih Tanggal Masehi</label>
+    <input type="date" class="form-control" name="tanggal" required>
+  </div>
+  <button type="submit" class="btn btn-primary">Konversi</button>
+</form>
+
+{% if hasil %}
+<div class="alert alert-success mt-3">
+  <strong>Julian Date:</strong> {{ hasil }}
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Hijriah → Julian Date (JD)</h2>
+<form method="POST" class="mt-3">
+  <div class="row">
+    <div class="col-md-2">
+      <label class="form-label">Tanggal</label>
+      <input type="number" name="hari" class="form-control" min="1" max="30" required>
+    </div>
+    <div class="col-md-4">
+      <label class="form-label">Bulan</label>
+      <select class="form-select" name="bulan" required>
+        {% for idx, nama in enumerate(bulan_hijriah_nama, start=1) %}
+        <option value="{{ idx }}">{{ nama }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="col-md-3">
+      <label class="form-label">Tahun</label>
+      <input type="number" name="tahun" class="form-control" required>
+    </div>
+  </div>
+  <button type="submit" class="btn btn-primary mt-3">Konversi</button>
+</form>
+
+{% if hasil %}
+<div class="alert alert-success mt-3">
+  <strong>Julian Date:</strong> {{ hasil }}
+</div>
+{% endif %}
+{% endblock %}

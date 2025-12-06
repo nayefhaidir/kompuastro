@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center mb-4">
+  <h1 class="fw-bold">Aplikasi Konversi Kalender & Jadual Sholat</h1>
+  <p class="lead mt-3">Konversi Kalender Masehi ↔ Hijriah ↔ Julian Date dan Penentuan Waktu Sholat</p>
+  <hr>
+  <p>Pilih salah satu fitur di bawah untuk memulai.</p>
+</div>
+
+<!-- Bagian Konversi Kalender -->
+<h3 class="fw-bold mb-3">Konversi Kalender</h3>
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-5">
+  <div class="col">
+    <div class="card shadow-sm h-100">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bold">Masehi → Hijriah</h5>
+        <p class="card-text">Konversi tanggal dari kalender Masehi ke Hijriah.</p>
+        <a href="/masehi-ke-hijriah" class="btn btn-primary w-100">Mulai</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card shadow-sm h-100">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bold">Hijriah → Masehi</h5>
+        <p class="card-text">Konversi tanggal dari kalender Hijriah ke Masehi.</p>
+        <a href="/hijriah-ke-masehi" class="btn btn-primary w-100">Mulai</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card shadow-sm h-100">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bold">Masehi → JD</h5>
+        <p class="card-text">Hitung nilai Julian Date dari tanggal Masehi.</p>
+        <a href="/masehi-ke-jd" class="btn btn-primary w-100">Mulai</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card shadow-sm h-100">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bold">JD → Masehi</h5>
+        <p class="card-text">Konversi Julian Date menjadi tanggal Masehi.</p>
+        <a href="/jd-ke-masehi" class="btn btn-primary w-100">Mulai</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card shadow-sm h-100">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bold">Hijriah → JD</h5>
+        <p class="card-text">Konversi tanggal Hijriah ke Julian Date.</p>
+        <a href="/hijriah-ke-jd" class="btn btn-primary w-100">Mulai</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card shadow-sm h-100">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bold">JD → Hijriah</h5>
+        <p class="card-text">Konversi Julian Date ke kalender Hijriah.</p>
+        <a href="/jd-ke-hijriah" class="btn btn-primary w-100">Mulai</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bagian Jadwal Sholat -->
+<h3 class="fw-bold mb-3">Jadwal Sholat</h3>
+<div class="row">
+  <div class="div">
+  <div class="card shadow-sm h-100">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bold">Penentuan Jadwal Sholat</h5>
+        <p class="card-text">
+          Hitung waktu sholat harian berdasarkan lokasi Anda secara otomatis,
+          lengkap dengan pilihan kriteria perhitungan sesuai standar berbagai negara.
+        </p>
+        <a href="/sholat" class="btn btn-primary w-100">Buka Jadwal Sholat</a>
+      </div>
+    </div>
+  </div>
+  <br>
+  <div class="div h-100 mt-4">
+  <div class="card shadow-sm h-100">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bold">Penentuan Jadwal Sholat Bulanan</h5>
+        <p class="card-text">
+          Hitung waktu sholat bulanan berdasarkan lokasi Anda secara otomatis,
+          lengkap dengan pilihan kriteria perhitungan sesuai standar berbagai negara.
+        </p>
+        <a href="/sholatbulanan" class="btn btn-primary w-100">Buka Jadwal Sholat Bulanan</a>
+      </div>
+    </div>
+  </div>
+</div>  
+</div>
+{% endblock %}
